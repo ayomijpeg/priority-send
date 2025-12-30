@@ -44,7 +44,7 @@ export async function POST(req: NextRequest) {
 
     // Send Email via Resend
     const { data: emailData, error: emailError } = await resend.emails.send({
-      from: `${fromName} <mail@priority-send-app.com>`, // Reminder: Change to verified domain later
+      from: `${fromName} <admin@priority-send-app.com>`, // Reminder: Change to verified domain later
       to: [to],
       replyTo: replyTo, // FIXED: Changed from reply_to to replyTo
       subject: subject,
